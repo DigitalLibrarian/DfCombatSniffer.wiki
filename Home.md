@@ -5,6 +5,6 @@ The solution consists of
 * combat-sniffer.lua that you install in your %DF%/hack/scripts/ directory
 * an external .net tool to analyze data collected by the sniffer
 
-To download, go to Releases tab.  
+To download, go to [Releases tab](https://github.com/DigitalLibrarian/DfCombatSniffer/releases).  
 For instructions of use, go to the [How to use](https://github.com/DigitalLibrarian/DfCombatSniffer/wiki/How-to-use).  
 For the historical discussions regarding the tool and uses, see [the bay12forums thread](http://www.bay12forums.com/smf/index.php?topic=160694.msg7183064#msg7183064).
