@@ -7,4 +7,4 @@ The solution consists of
 
 To download, go to Releases tab.
 
-For instructions of use, Go to the How to Use page.
+For instructions of use, go to the How to Use page.
