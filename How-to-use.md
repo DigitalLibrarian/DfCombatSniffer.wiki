@@ -1,4 +1,4 @@
-Using the tool involves first recording data, and then opening it in the viewer application.
+Once you have the combat-sniffer.lua script installed in %DF%/hack/scripts/, using the tool involves first recording data, and then opening it in the viewer application.
 
 The first step is to design an area battle that you would like.  I suggest you pause the game prior to creating any creatures or anything, so you have a chance to run the sniffer.  The sniffer creates "sessions", which are just handy groupings.  It is helpful to create a separate session for each battle that you are studying.
 
