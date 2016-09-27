@@ -7,4 +7,4 @@ The solution consists of
 
 To download, go to Releases tab.  
 For instructions of use, go to the How to Use page.  
-For the historical discussions regarding the tool and uses, see [the bay12forums thread](http://www.bay12forums.com/smf/index.php?topic=160694.msg7183064#msg7183064)
+For the historical discussions regarding the tool and uses, see [the bay12forums thread](http://www.bay12forums.com/smf/index.php?topic=160694.msg7183064#msg7183064).
