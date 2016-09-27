@@ -5,5 +5,5 @@ The solution consists of
 * combat-sniffer.lua that you install in your %DF%/hack/scripts/ directory
 * an external .net tool to analyze data collected by the sniffer
 
-
- 
+To download, go to Releases tab.
+For instructions of use, Go to the How to Use page.
