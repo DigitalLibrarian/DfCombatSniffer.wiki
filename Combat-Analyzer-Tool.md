@@ -6,4 +6,5 @@ The solution consists of
 * an external .net tool to analyze data collected by the sniffer
 
 To download, go to Releases tab.
+
 For instructions of use, Go to the How to Use page.
