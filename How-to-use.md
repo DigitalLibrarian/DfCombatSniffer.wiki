@@ -12,3 +12,7 @@ Feel free to create any many sessions as you like.  To start a new session durin
 Once you have collected all the data you would like to analyze, you can launch the DfCombatSnifferReaderApp.exe
 
 Click File -> Open and navigate to your %DF% directory.  Open "combat-sniffer-log.txt".  
+
+It might take a few seconds, but the ui should load the data and you can view it to your heart's content.
+
+Note, after opening a file, the program will remember the filename.  You can hit F5 to refresh, effectively paging in the data from live arena matches, as you like.
