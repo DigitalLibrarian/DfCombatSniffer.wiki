@@ -1,4 +1,4 @@
-Welcome to the Dwarf Fortress combat analyzer.  This repository is for a tool that helps the user record combat data from arena mode, and then analyze that data in detail at a later time.  
+Welcome to the Dwarf Fortress combat analyzer.  This repository is for a tool that helps the user record combat data from arena mode, and then analyze that data in detail at a later time.  The tool was originally created to investigate the damage model in Dwarf Fortress itself, and also to facilitate modded creature development.
 
 The solution consists of   
  
@@ -7,3 +7,4 @@ The solution consists of
 
 To download, go to Releases tab.  
 For instructions of use, go to the How to Use page.
+For the historical discussions regarding the tool and uses, see [the bay12forums thread](http://www.bay12forums.com/smf/index.php?topic=160694.msg7183064#msg7183064)
