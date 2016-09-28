@@ -17,6 +17,7 @@ It might take a few seconds, but the ui should load the data and you can view it
 
 Note, after opening a file, the program will remember the filename.  You can hit F5 to refresh, effectively paging in the data from live arena matches, as you like.
 
+Also please note, that when running the sniffer, you should expect some extra lag as it sniffs out data and writes it to disk.  This isn't a thing that you wanna leave running all the time.
 
 If you encounter any errors, please email your combat-sniffer-log.txt to adam.s.corum@gmail.com along with the exception message.
 
