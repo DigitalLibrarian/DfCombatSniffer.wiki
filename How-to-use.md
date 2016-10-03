@@ -7,7 +7,7 @@ If you run 'combat-sniffer' in the df hack window it will show the usage :
 >        combat-sniffer -start                           start an unnamed session
 >        combat-sniffer -start "<name of session>"       start a named session
 
-Feel free to create any many sessions as you like.  To start a new session during an existing one, just run the -start command again.
+Feel free to create as many sessions as you like.  To start a new session during an existing one, just run the -start command again.
 
 Once you have collected all the data you would like to analyze, you can launch the DfCombatSnifferReaderApp.exe
 
